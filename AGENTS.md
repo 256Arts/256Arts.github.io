@@ -251,6 +251,12 @@ beside them. Badge and pills share the hero's `.button-row`, with the platform
 list in a `.tag` paragraph underneath. The closing `.stage` repeats the badge on
 its own.
 
+**BrickStock** (`/brickstock/`) is Mac-only and ships outside the App Store
+(notarized Developer ID build on GitHub releases), so it has no badge and no AASA
+entry: a `.button large filled` links `releases/latest/download/BrickStock.app.zip`
+(keep the asset name stable). Its Mac shots are hand-placed `macN.jxl` from
+`Repo Assets/BrickStock/Screenshots/Mac N.png` (the runner only publishes iPhone/iPad).
+
 ## Contact form
 
 `/contact/` posts to `api.256arts.com/contact`, served by the private

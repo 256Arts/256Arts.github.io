@@ -45,6 +45,10 @@ groups:
         tagline: LEGO set discounts
         url: /brickdeals/
         icon: /apps/icon_brickdeals.jxl
+      - name: BrickStock
+        tagline: BrickLink inventory
+        url: /brickstock/
+        icon: /apps/icon_brickstock.jxl
   - title: Fun Stuff
     short: Fun
     home: false

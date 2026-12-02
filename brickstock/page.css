@@ -1,0 +1,22 @@
+.app-hero {
+    --app-color: #ff5a4b;
+    --stage-art: radial-gradient(120% 70% at 50% 0%, #c42e24 0%, #5a1410 45%, #000 100%);
+}
+
+/* A Mac screenshot: already a window on a wallpaper, so it needs no device frame. */
+.mac-shot {
+    display: block;
+    width: 1000px;
+    max-width: 100%;
+    height: auto;
+    margin: 48px auto 0;
+    border-radius: 14px;
+    box-shadow: var(--shadow-lg);
+}
+.app-hero .mac-shot {
+    margin-top: 64px;
+}
+
+.features {
+    margin-top: 32px;
+}
